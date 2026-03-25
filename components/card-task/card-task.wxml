@@ -1,0 +1,17 @@
+<view class="task-card">
+
+<view class="header">
+  <text class="task-title">{{tittle}}</text>
+
+  <text class="badge {{background}} {{color}}">
+    {{status}}
+  </text>
+</view>
+
+
+<view class="footer">
+  <text class="date">📅 {{dateFin}}</text>
+  <text class="date"> {{user}}</text>
+</view>
+
+</view>

@@ -1,0 +1,38 @@
+<view class="h-full bg-strong-white border-green w-full py-8 border-green gap-4 flex flex-col  items-center ">
+  <view class="w-full">
+    <custom-button btnSize="add-btn-size rounded-lg text-xl" background="bg-red" color="text-white" text="<-" bind:click="handleLogout"></custom-button>
+  </view>
+
+  <view class="bg-strong-white w-full  gap-4 flex flex-col justify-center items-center ">
+    <text class="page-title">Gestion des tâches</text>
+
+    <!-- Dashboard -->
+    <view class="flex w-90 justify-between">
+      <card-dashboard title="Total" count="{{stats.total}}" />
+      <card-dashboard title="En cours" count="{{stats.encours}}" />
+      <card-dashboard title="A faire" count="{{stats.encours}}" />
+      <card-dashboard title="Terminées" count="{{stats.termine}}" />
+    </view>
+
+    <!-- Search + Add -->
+    <view class="bg-white flex justify-between items-center  w-85 rounded-lg p-2 ">
+
+      <custom-input name="search-input" placeholder="Rechercher..." bind:update="handleSearch" />
+      <custom-button btnSize="add-btn-size rounded-lg text-xl" background="bg-green" color="text-white" text="+"></custom-button>
+
+    </view>
+
+    <!-- Task List -->
+    <view class="task-list w-90">
+      <view wx:if="{{tasks.length===0}}" class="w-full flex justify-center">
+        <text>Aucune tâche disponible</text>
+      </view>
+      <scroll-view scroll-y="true" style="height: 400px;">
+        <block wx:for="{{tasks}}" wx:key="index">
+          <card-task tittle="{{item.description}}" dateFin="{{item.createAt}}" background="{{item.etat ==='En_Cours'?'bg-doing': 'bg-done'}}" status="{{item.etat}}" color="{{item.etat ==='En_Cours'?'text-blue': 'text-green'}}" user="{{item.user.nom}}" />
+        </block>
+      </scroll-view>
+    </view>
+  </view>
+
+</view>

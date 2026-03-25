@@ -1,0 +1,10 @@
+{
+
+    "usingComponents": {
+      "card-task": "/components/card-task/card-task",
+      "card-dashboard": "/components/card-dashboard/card-dashboard",
+      "custom-input": "/components/custom-input/custom-input",
+      "custom-button": "/components/custom-button/custom-button"
+    }
+}
+  

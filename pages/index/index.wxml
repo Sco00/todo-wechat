@@ -1,0 +1,29 @@
+<view class="container bg-strong-white">
+
+<view class="card">
+
+  <view class="w-full flex justify-center">
+    <text class="title">Connexion</text>
+  </view>
+<view class="flex flex-col gap-2">
+  <custom-input
+    label="Email"
+    placeholder="Entrez votre email"
+    type="text"
+    bind:update="handleLogin"
+  />
+
+  <custom-input
+    label="Mot de passe"
+    placeholder="Entrez votre mot de passe"
+    type="password"
+    bind:update="handlePassword"
+  />
+
+  <custom-button btnSize="connexion-btn-size" background="bg-green" color="text-white" text="Se Connecter" bind:click="handleSubmit"/>
+</view>
+
+
+</view>
+
+</view>

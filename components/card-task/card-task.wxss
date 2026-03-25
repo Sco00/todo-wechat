@@ -1,0 +1,48 @@
+.task-card {
+  background: white;
+  padding: 30rpx;
+  border-radius: 30rpx;
+  margin-bottom: 30rpx;
+  box-shadow: 0 8rpx 25rpx rgba(0,0,0,0.05);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-title {
+  font-size: 32rpx;
+  font-weight: bold;
+}
+
+.description {
+  color: #666;
+  font-size: 26rpx;
+}
+
+.footer {
+  font-size: 24rpx;
+  color: #888;
+}
+
+.badge {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 120rpx;
+  border-radius: 20rpx;
+  font-size: 25rpx;
+}
+
+/* Status colors */
+.encours {
+  background: #e0ecff;
+  color: #2979ff;
+}
+
+.termine {
+  background: #e6f7ec;
+  color: #2e7d32;
+}

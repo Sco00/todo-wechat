@@ -1,0 +1,4 @@
+<view class="flex justify-center items-center {{btnSize}} {{background}} {{color}}" 
+  bindtap="onTap">
+  {{text}}
+</view>

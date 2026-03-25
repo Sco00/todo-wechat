@@ -1,0 +1,8 @@
+ <input
+    class="{{name}}"
+    label="{{label}}"
+    placeholder="{{placeholder}}"
+    type="{{type}}"
+    value="{{value}}"
+    bindinput="onInput"
+  />

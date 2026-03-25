@@ -1,0 +1,22 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  width: 150rpx;
+  height: 150rpx;
+  border-radius: 8px;
+  box-shadow: 0 6rpx 20rpx rgba(0,0,0,0.05);
+}
+
+.title {
+  font-size: 24rpx;
+  color: #777;
+}
+
+.number {
+  font-size: 40rpx;
+  font-weight: bold;
+  margin-top: 10rpx;
+}
